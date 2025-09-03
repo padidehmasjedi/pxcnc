@@ -1,0 +1,110 @@
+/* Reset basics */
+body {
+  margin: 0;
+  font-family: "DIN 2014", sans-serif;
+  background: #fff;
+  color: #222;
+}
+
+/* Wrapper */
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  padding: 20px;
+  text-align: left;
+  background: #f5f5f5;
+}
+.header img {
+  max-height: 60px;
+}
+
+/* Announcement Section */
+.pcnc-announcement {
+  max-width: 760px;
+  margin: 60px auto;
+  padding: 0 24px;
+  text-align: left;
+}
+
+.pcnc-announcement h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.pcnc-title {
+  font-size: 38px;
+  font-weight: 700;
+  color: #008d8a; /* Phoenix teal */
+  margin: 10px 0 20px;
+}
+
+.pcnc-logo {
+  display: block;
+  max-width: 320px;
+  margin: 20px 0 30px;
+}
+
+.pcnc-announcement p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+/* Buttons */
+.pcnc-btn {
+  display: inline-block;
+  margin: 12px 0 28px;
+  padding: 14px 26px;
+  background-color: #008d8a;
+  color: #fff !important;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: .05em;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.2s ease;
+}
+
+.pcnc-btn:hover {
+  background-color: #006e6c;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+  transform: translateY(-2px);
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+  background: #262234;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer__logo img {
+  max-height: 40px;
+}
+
+.footer__bottom {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.footer__bottom a {
+  color: #fff;
+  text-decoration: underline;
+}
+/* Center Hustle buttons cleanly */
+.hustle-layout .hustle-button-cta {
+  display: block;          /* make button a block */
+  margin: 15px auto;       /* center horizontally */
+  text-align: center;      /* keep text centered inside */
+}
